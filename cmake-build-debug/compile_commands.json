@@ -1,8 +1,14 @@
 [
 {
-  "directory": "C:/Users/Public/CLion/AO-projekt/cmake-build-debug",
-  "command": "C:\\Users\\Pchełka\\AppData\\Local\\Programs\\CLion\\bin\\mingw\\bin\\g++.exe -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\AO_projekt.dir\\main.cpp.obj -c C:\\Users\\Public\\CLion\\AO-projekt\\main.cpp",
-  "file": "C:/Users/Public/CLion/AO-projekt/main.cpp",
-  "output": "C:/Users/Public/CLion/AO-projekt/cmake-build-debug/CMakeFiles/AO_projekt.dir/main.cpp.obj"
+  "directory": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/cmake-build-debug",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1452~1.370\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -D_MBCS -external:I\"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include\" -external:I\"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include\\cccl\" -external:W0 /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od -std:c++20 -MDd -RTC1 -Zi -mavx2 @CMakeFiles\\AO_projekt.dir\\main.cpp.obj.modmap /FoCMakeFiles\\AO_projekt.dir\\main.cpp.obj /FdCMakeFiles\\AO_projekt.dir\\ /FS -c C:\\Users\\Public\\CLion\\akceleracja_obliczen_projekt\\main.cpp",
+  "file": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/main.cpp",
+  "output": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/cmake-build-debug/CMakeFiles/AO_projekt.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\NVIDIA~2\\CUDA\\v13.5\\bin\\nvcc.exe -forward-unknown-to-host-compiler -D_MBCS -isystem \"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include\" -isystem \"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include\\cccl\" -D_WINDOWS -Xcompiler=\" /EHsc\" -Xcompiler=\" -Ob0 -Od\" -std=c++20 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" -Xcompiler=-MDd -Xcompiler=-RTC1 -Xcompiler=-Zi -mavx2 -x cu -c C:\\Users\\Public\\CLion\\akceleracja_obliczen_projekt\\GPU\\brute_force_gpu.cu -o CMakeFiles\\AO_projekt.dir\\GPU\\brute_force_gpu.cu.obj -Xcompiler=-FdCMakeFiles\\AO_projekt.dir\\,-FS",
+  "file": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/GPU/brute_force_gpu.cu",
+  "output": "C:/Users/Public/CLion/akceleracja_obliczen_projekt/cmake-build-debug/CMakeFiles/AO_projekt.dir/GPU/brute_force_gpu.cu.obj"
 }
 ]
