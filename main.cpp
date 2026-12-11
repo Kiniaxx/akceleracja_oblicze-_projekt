@@ -14,8 +14,8 @@
 using namespace std;
 using namespace std::chrono;
 
-constexpr int max_len = 5;
-constexpr int iterations = 4;
+constexpr int max_len = 8;
+constexpr int iterations = 3;
 
 int main() {
     constexpr int pwd_length = max_len;
@@ -76,7 +76,8 @@ int main() {
         uint8_t target_hash[16];
         md5(reinterpret_cast<const uint8_t*>(secret_password.c_str()), secret_password.length(), target_hash);
 
-        cout << "--- Rozpoczynam lamanie hasla (Sekwencyjne) ---" << endl;
+        /*
+         *cout << "--- Rozpoczynam lamanie hasla (Sekwencyjne) ---" << endl;
         auto start_seq = high_resolution_clock::now();
 
         char guess_seq[32] = {};
@@ -100,6 +101,7 @@ int main() {
         }
         cout << "Czas dzialania (Seq): " << time_seq.count() << " sekund.\n\n";
 
+
         cout << "Rozpoczynam lamanie hasla (AVX2)" << endl;
         auto start_avx2 = high_resolution_clock::now();
 
@@ -113,6 +115,7 @@ int main() {
             }
         }
 
+
         auto end_avx2 = high_resolution_clock::now();
         duration<double> time_avx2 = end_avx2 - start_avx2;
 
@@ -122,6 +125,7 @@ int main() {
             cout << "Nie znaleziono hasla." << endl;
         }
         cout << "Czas dzialania (AVX2): " << time_avx2.count() << " sekund.\n\n";
+
 
         cout << "Rozpoczynam lamanie hasla (Wspolbieznie: watki + AVX2)" << endl;
         cout << "Liczba watkow: " << (n_threads ? n_threads : 4) << endl;
@@ -147,6 +151,7 @@ int main() {
         }
         cout << "Czas dzialania (Parallel + AVX2): " << time_par.count() << " sekund.\n\n";
 
+
         cout << "Rozpoczynam lamanie hasla (Wspolbieznie bez AVX: tylko watki)" << endl;
         auto start_par_seq = high_resolution_clock::now();
 
@@ -170,6 +175,7 @@ int main() {
         }
         cout << "Czas dzialania (Parallel bez AVX): " << time_par_seq.count() << " sekund.\n\n";
 
+*/
         // wersja 1 GPU
         auto start_gpu = high_resolution_clock::now();
         char guess_gpu[32] = {};
@@ -211,7 +217,8 @@ int main() {
         }
         cout << "Czas dzialania (GPU) dla wersji 2: " << time_gpu_fast.count() << " sekund.\n\n";
 
-        cout << "Czas Sekwencyjny:       " << time_seq.count() << " s" << endl;
+        /*
+         cout << "Czas Sekwencyjny:       " << time_seq.count() << " s" << endl;
         cout << "Czas AVX2:              " << time_avx2.count() << " s" << endl;
         cout << "Czas Parallel (watki):  " << time_par_seq.count() << " s" << endl;
         cout << "Czas Parallel + AVX2:   " << time_par.count() << " s" << endl;
@@ -235,9 +242,11 @@ int main() {
         }
 
         sum_seq     += time_seq.count();
+
         sum_avx2    += time_avx2.count();
-        sum_par     += time_par.count();
-        sum_par_seq += time_par_seq.count();
+        */
+        //sum_par     += time_par.count();
+        //sum_par_seq += time_par_seq.count();
         sum_gpu     += time_gpu.count();
         sum_gpu_fast     += time_gpu_fast.count();
     }

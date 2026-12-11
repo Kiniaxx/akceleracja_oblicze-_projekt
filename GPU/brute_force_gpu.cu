@@ -147,7 +147,11 @@ bool brute_force_gpu(const size_t* len, const uint8_t* target_hash, char* out_gu
     CUDA_CHECK(cudaMemcpyToSymbol(g_found, &zero, sizeof(int)));
 
     const int block_size = 256;
-    const int grid_size  = static_cast<int>((total + block_size - 1) / block_size);
+
+    uint64_t ideal_blocks = (total + block_size - 1) / block_size;
+    const uint64_t max_blocks = 65535ULL * 32ULL;
+    const int grid_size = static_cast<int>(std::min<uint64_t>(ideal_blocks, max_blocks));
+
     const size_t shared_bytes = static_cast<size_t>(cs_len);
 
     // rozdzielenie na wersje
